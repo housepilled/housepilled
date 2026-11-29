@@ -7,5 +7,5 @@ why this so mad
 <img width="498" height="281" alt="IMG_6876" src="https://github.com/user-attachments/assets/9c25cf0a-3dd3-4b7d-a9f5-3b39639c4e30" />
 
 
-<img width="892" height="912" alt="IMG_6881" src="https://github.com/user-attachments/assets/650e89ef-3825-4a17-ad77-1ceab4c58f31" />
+>
 <img width="508" height="680" alt="IMG_6882" src="https://github.com/user-attachments/assets/8573dbcd-0e27-4215-b47c-f0f017613424" />
